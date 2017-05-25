@@ -1,7 +1,7 @@
 Welcome to the momentz4ever-nservices wiki!
 
 Create a new branch
-`git branch -b "new branch name"`
+`git checkout -b "new branch name"`
 
 
 Push your branch code to this repository
