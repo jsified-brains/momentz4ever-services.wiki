@@ -7,3 +7,7 @@ Create a new branch
 Push your branch code to this repository
 
 `git push -u origin "new branch name"`
+
+To compile and start node server, use the below command
+
+`npm run compileStart`
