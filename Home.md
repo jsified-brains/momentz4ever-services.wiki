@@ -6,7 +6,7 @@ Create a new branch
 
 Push your branch code to this repository
 
-`git push -u origin "new branch name"`
+`git push -u origin "some-suitable-name-of-your-new-branch-name-with-no-spaces"`
 
 To compile and start node server, use the below command
 
